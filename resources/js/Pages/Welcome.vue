@@ -1,7 +1,7 @@
 <template>
     <Head title="Welcome" />
     <div
-        class="min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-950 transition-colors duration-300">
+        class="min-h-screen bg-linear-to-br from-gray-50 via-white to-gray-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-950 transition-colors duration-300">
         <!-- Top Bar -->
         <div
             class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-700/50">
@@ -18,7 +18,7 @@
                                 {{ appName }}
                             </span>
                             <span
-                                class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded text-xs text-gray-600 dark:text-gray-400">
+                                class="px-2 py-0.5 bg-gray-100 dark:bg-gray-700 rounded-sm text-xs text-gray-600 dark:text-gray-400">
                                 v{{ appVersion }}
                             </span>
                         </div>
@@ -51,7 +51,7 @@
             <!-- Hero Section -->
             <div class="text-center mb-16 animate-fade-in-up">
                 <div
-                    class="inline-block mb-6 p-3 rounded-2xl bg-gradient-to-br from-indigo-500/10 via-purple-500/10 to-pink-500/10">
+                    class="inline-block mb-6 p-3 rounded-2xl bg-linear-to-br from-indigo-500/10 via-purple-500/10 to-pink-500/10">
                     <div
                         class="w-16 h-16 sm:w-20 sm:h-20 text-indigo-500 dark:text-indigo-600 mx-auto">
                         <LogoIcon />
@@ -61,7 +61,7 @@
                 <h1
                     class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-6">
                     <span
-                        class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 dark:from-indigo-400 dark:via-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
+                        class="bg-linear-to-r from-indigo-600 via-purple-600 to-pink-600 dark:from-indigo-400 dark:via-purple-400 dark:to-pink-400 bg-clip-text text-transparent">
                         Virtual File System
                     </span>
                 </h1>
@@ -94,7 +94,7 @@
             <!-- CTA Section -->
             <div
                 v-if="!$page.props.auth.user && (canLogin || canRegister)"
-                class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 p-8 sm:p-12 text-white mb-16">
+                class="relative overflow-hidden rounded-2xl bg-linear-to-r from-indigo-500 via-purple-500 to-pink-500 p-8 sm:p-12 text-white mb-16">
                 <div class="relative z-10 max-w-3xl mx-auto text-center">
                     <h3 class="text-2xl sm:text-3xl font-bold mb-4">
                         Start Organizing Your Virtual Files Today

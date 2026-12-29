@@ -1,3 +1,4 @@
+import eslintConfigPrettier from 'eslint-config-prettier';
 import eslintPluginImport from 'eslint-plugin-import';
 import eslintPluginPrettier from 'eslint-plugin-prettier';
 import eslintPluginPromise from 'eslint-plugin-promise';
@@ -127,17 +128,12 @@ export default [
         },
         settings: {
             'import/resolver': {
-                alias: {
-                    map: [
-                        ['@', './resources/js'],
-                        ['~', './resources'],
-                    ],
-                    extensions: ['.js', '.vue', '.json'],
-                },
-                node: {
-                    extensions: ['.js', '.vue', '.json'],
+                typescript: {
+                    alwaysTryTypes: true,
+                    project: './jsconfig.json',
                 },
             },
         },
     },
+    eslintConfigPrettier,
 ];

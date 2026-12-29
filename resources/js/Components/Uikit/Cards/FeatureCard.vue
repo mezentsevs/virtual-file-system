@@ -1,6 +1,6 @@
 <template>
     <div
-        class="group h-full p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+        class="group h-full p-6 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-xs hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
         :style="{ animationDelay: `${delay}ms` }"
         :class="[
             'animate-fade-in-up',
@@ -58,12 +58,12 @@
                     class="w-full h-1 rounded-full"
                     :class="[
                         color === 'indigo'
-                            ? 'bg-gradient-to-r from-indigo-400 to-transparent'
+                            ? 'bg-linear-to-r from-indigo-400 to-transparent'
                             : color === 'purple'
-                              ? 'bg-gradient-to-r from-purple-400 to-transparent'
+                              ? 'bg-linear-to-r from-purple-400 to-transparent'
                               : color === 'blue'
-                                ? 'bg-gradient-to-r from-blue-400 to-transparent'
-                                : 'bg-gradient-to-r from-pink-400 to-transparent',
+                                ? 'bg-linear-to-r from-blue-400 to-transparent'
+                                : 'bg-linear-to-r from-pink-400 to-transparent',
                     ]" />
             </div>
         </div>

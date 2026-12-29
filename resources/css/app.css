@@ -1,9 +1,11 @@
+@import 'tailwindcss';
 @import 'animation.css';
 @import 'selection.css';
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@config '../../tailwind.config.js';
 
 [x-cloak] {
     display: none;

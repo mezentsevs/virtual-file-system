@@ -116,6 +116,8 @@ setUp();
 </script>
 
 <style scoped>
+@reference 'tailwindcss';
+
 .image-button.current-tab {
     @apply fill-indigo-500;
 }

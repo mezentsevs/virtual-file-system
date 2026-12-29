@@ -1,6 +1,6 @@
 <template>
     <button
-        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 dark:text-gray-500 hover:text-gray-500 dark:hover:text-gray-400 focus:outline-none focus:text-gray-500 dark:focus:text-gray-400 transition duration-150 ease-in-out cursor-pointer"
+        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 dark:text-gray-500 hover:text-gray-500 dark:hover:text-gray-400 focus:outline-hidden focus:text-gray-500 dark:focus:text-gray-400 transition duration-150 ease-in-out cursor-pointer"
         type="button"
         aria-label="Toggle theme"
         @click="toggleTheme">
