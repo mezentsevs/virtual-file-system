@@ -7,6 +7,13 @@
 
 @config '../../tailwind.config.js';
 
+@layer base {
+    button,
+    [role='button'] {
+        cursor: pointer;
+    }
+}
+
 [x-cloak] {
     display: none;
 }
